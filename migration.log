@@ -1,0 +1,13 @@
+2026-06-06 01:47:45,452 [INFO] === FILLOI MIGRIMI ===
+2026-06-06 01:47:45,453 [INFO] \u2705 Lidhja me SQLite u krijua.
+2026-06-06 01:47:46,369 [INFO] \u2705 Lidhja me MongoDB u krijua.
+2026-06-06 01:47:46,534 [INFO] \u2705 Teams: 24 ekipe u migruan.
+2026-06-06 01:47:47,277 [INFO] \u2705 Matches: 51 ndeshje u migruan, 0 u anashkaluan.
+2026-06-06 01:47:49,324 [INFO] \u2705 Players: 495 lojtarë u migruan, 0 u anashkaluan.
+2026-06-06 01:48:06,567 [INFO] \u2705 Events: 187924 evente u migruan, 0 u anashkaluan.
+2026-06-06 01:48:07,202 [INFO]   teams: 24 dokumente
+2026-06-06 01:48:08,291 [INFO]   matches: 51 dokumente
+2026-06-06 01:48:10,210 [INFO]   players: 495 dokumente
+2026-06-06 01:48:10,604 [INFO]   events: 187924 dokumente
+2026-06-06 01:48:10,605 [INFO] === MIGRIMI U KOMPLETUA ===
+2026-06-06 01:48:10,605 [INFO] Lidhja SQLite u mbyll.
